@@ -1,2 +1,2 @@
-Welcome to the BomberCat wiki!
-vBeta
+# Welcome to the BomberCat wiki!
+Version Beta
