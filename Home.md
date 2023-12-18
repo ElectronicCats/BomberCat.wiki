@@ -1,11 +1,24 @@
 # Welcome to the BomberCat wiki!
 
-![](https://sp-ao.shortpixel.ai/client/to_webp,q_lossy,ret_img,w_570,h_684/https://electroniccats.com/wp-content/uploads/2022/08/06_BomberCat-Black.png)
-
-                                           Find the black version in our store!
-                                           Note: Pink color is a D3FC0N (DEFCON 30) special version.
-
-
-<a href="https://electroniccats.com/store/bombercat/">
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104" />
+<p align=center>
+<a>
+<img src="https://github.com/ElectronicCats/BomberCat/assets/107638696/d3b4ab4b-b96d-451d-a8b9-4f40a8819247" width=30%>
+<img src="https://github.com/ElectronicCats/BomberCat/assets/107638696/7b1c08ce-e6d3-45ae-92c1-946f1115f7e6" width=30%>
 </a>
+</p>
+
+
+***
+
+<p align=center>
+Find the black version in our store!
+<p align=center>
+Note: Pink color is a D3FC0N (DEFCON 30) special version.
+</p>
+</p>
+
+<p align=center>
+<a href="https://electroniccats.com/store/bombercat/">
+  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" width=20%/>
+</a>
+</p>
