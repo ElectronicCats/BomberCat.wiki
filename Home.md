@@ -11,7 +11,7 @@
 ***
 
 <p align=center>
-Find the black version in our store!
+Find BomberCat Black version in our store!
 <p align=center>
 Note: Pink color is a D3FC0N (DEFCON 30) special version.
 </p>
