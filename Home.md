@@ -2,8 +2,8 @@
 
 <p align=center>
 <a>
-<img src="https://github.com/ElectronicCats/BomberCat/assets/107638696/d3b4ab4b-b96d-451d-a8b9-4f40a8819247" width=30%>
-<img src="https://github.com/ElectronicCats/BomberCat/assets/107638696/7b1c08ce-e6d3-45ae-92c1-946f1115f7e6" width=30%>
+<img src="https://github.com/ElectronicCats/BomberCat/assets/107638696/d3b4ab4b-b96d-451d-a8b9-4f40a8819247" width=35%>
+<img src="https://github.com/ElectronicCats/BomberCat/assets/107638696/7b1c08ce-e6d3-45ae-92c1-946f1115f7e6" width=35%>
 </a>
 </p>
 
