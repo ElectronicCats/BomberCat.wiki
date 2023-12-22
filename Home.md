@@ -19,6 +19,6 @@ Find BomberCat Black version in our store!
 
 <p align=center>
 <a href="https://electroniccats.com/store/bombercat/">
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" width=20%/>
+  <img src="https://github.com/ElectronicCats/BomberCat/assets/107638696/f9bbb579-0f5c-4f9f-a3ca-376aa8895035" width=20%/>
 </a>
 </p>
