@@ -33,4 +33,4 @@
   * [Where can I get a case for my BomberCat? 🪖](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs#where-can-i-get-a-case-for-my-bombercat-)
   * [I need a battery 🔋, What are my options?](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs#i-need-a-battery--what-are-my-options)
   * [My BomberCat has WiFi connectivity issues 📶, What can I do?](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs#my-bombercat-has-wifi-connectivity-issues--what-can-i-do)
-  * [My BomberCat is sending extra/random characters](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs#my-bombercat-is-sending-extrarandom-characters]
+  * [My BomberCat is sending extra/random characters](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs#my-bombercat-is-sending-extrarandom-characters)
