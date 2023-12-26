@@ -4,7 +4,7 @@
 
 * [**Home**](https://github.com/ElectronicCats/BomberCat/wiki)
 
-* [**How BomberCat's technologies works**](https://github.com/ElectronicCats/BomberCat/wiki/1.-How-BomberCat's-technologies-works)
+* [**How BomberCat's technologies work?**](https://github.com/ElectronicCats/BomberCat/wiki/1.-How-BomberCat's-technologies-works)
   * [NFC](https://github.com/ElectronicCats/BomberCat/wiki/1.-How-BomberCat's-technologies-works#nfc)
   * [MagSpoof](https://github.com/ElectronicCats/BomberCat/wiki/1.-How-BomberCat's-technologies-works#magspoof)
 
