@@ -2,7 +2,7 @@
 
 <p align=center>
 <a>
-<img width="1080" height="1080" alt="08 BOMBERCAT-V1 3" src="https://github.com/user-attachments/assets/a8c8fe8a-f8b7-4754-a2c2-242729feffb8" />
+<img BOMBERCAT-V1.3" src="https://github.com/user-attachments/assets/a8c8fe8a-f8b7-4754-a2c2-242729feffb8" />
 </a>
 </p>
 
