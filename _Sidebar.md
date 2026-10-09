@@ -48,6 +48,7 @@
     * [Tags](https://github.com/ElectronicCats/BomberCat/wiki/6.-Control-CLI-Usage#tags)
     * [Relay](https://github.com/ElectronicCats/BomberCat/wiki/6.-Control-CLI-Usage#relay)
     * [Capture](https://github.com/ElectronicCats/BomberCat/wiki/6.-Control-CLI-Usage#capture)
+    * [EMVy](https://github.com/ElectronicCats/BomberCat/wiki/6.-Control-CLI-Usage#emvy)
 
 * [**FAQs**](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs)
   * [Where can I get a case for my BomberCat? 🪖](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs#where-can-i-get-a-case-for-my-bombercat-)
